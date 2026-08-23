@@ -1,0 +1,3 @@
+# Vorschau-Stand – noch nicht die Live-Domain
+User-agent: *
+Disallow: /
